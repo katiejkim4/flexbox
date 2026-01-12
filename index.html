@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox practice</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #BFDDC4;
+            margin: 0;
+            padding: 0;
+        }
+        #parent {
+            display: flex;
+            background-color: #BFDDC4;
+            flex-direction: column;
+            padding:10px;
+            height: 100vh;
+            gap: 10px;
+        }
+        #rowone {
+            height: 20%;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        
+        }
+        .redbox {
+            background-color: #D18178;
+        }
+
+        #rowtwo {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+
+        #leftsection{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .greybox{
+            background-color: #7C8572;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .yellowbox{
+            background-color: #FEF355;
+            width: 20%;
+            height: 20%;
+        }
+        #rightsection{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .greenbox{
+            background-color: #899B5E;
+        }
+        div {
+            height:100%;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+<div id="parent">
+    <div id="rowone"> 
+        <div class="redbox"></div>
+        <div class="redbox"></div>
+        <div class="redbox"></div>
+    </div>
+    
+
+    <div id="rowtwo">
+
+    <div id="leftsection">
+      <div class="greybox">
+        <div class="yellowbox"></div>
+      </div>
+    </div>
+
+    <div id="rightsection">
+        <div class="greenbox"></div>
+        <div class="greenbox"></div>
+        <div class="greenbox"></div>
+        <div class="greenbox"></div>
+      </div>
+    </div>
+</div>
+</div>s
+
+</body>
